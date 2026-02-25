@@ -1,4 +1,4 @@
-# JobHub - Job Portal Application
+# JobHub - Job Portal App
 
 A modern job portal application built with React that allows users to search for jobs, submit applications, and manage their job search process.
 
